@@ -16,7 +16,7 @@ var telegram_group_link = "https://t.me/+XrEhRGYs3bw2ZWY1
 // =======================================================
 // YOUTUBE CHANNEL LINK
 // =======================================================
-var youtube_channel_link = "@FireZx99
+var youtube_channel_link = "@FIREZX99
 
 // =======================================================
 // NOTIFICATION TEXT
