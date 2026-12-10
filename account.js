@@ -1,7 +1,7 @@
 // =======================================================
 // WEBSITE NAME (NICKNAME)
 // =======================================================
-var website_name = "FIRE ZX
+var website_name = "MD-Jihad
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
@@ -11,16 +11,16 @@ var telegram_channel_link = "https://t.me/FireZx1
 // =======================================================
 // TELEGRAM GROUP LINK
 // =======================================================
-var telegram_group_link = "https://t.me/+XrEhRGYs3bw2ZWY1
+var telegram_group_link = "https://t.me/FireZx2
 
 // =======================================================
 // YOUTUBE CHANNEL LINK
 // =======================================================
-var youtube_channel_link = "@FIREZX99
+var youtube_channel_link = "https://www.youtube.com/@FIREZX99
 
 // =======================================================
 // NOTIFICATION TEXT
 // =======================================================
 var notification_text = `সবথেকে কম দামে টপ করার জন্য সেরা ওয়েবসাইট
 ১০০% বিশ্বস্ত ও দ্রুত ডেলিভারিতে
-অর্ডার করুন নিশ্চিন্তে ok 🤑🤑`;
+অর্ডার করুন নিশ্চিন্তে ok 🤑💯`;
